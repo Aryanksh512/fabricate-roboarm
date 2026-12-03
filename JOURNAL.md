@@ -6,3 +6,11 @@ Learned Fusion 360 basics through a tutorial. Built first assembly with a basepl
 
 
 **Total time spent: 1h**
+
+# December 2 7:30pm : Built all arm segments and first assembly in Fusion 360
+
+I made the upper arm, forearm, and wrist and the base for my robotic arm, scaling them each and adding holes in the center for the servos. I learned how to make hollow edges using the Shell tool, and most of it was straightforward since the parts are simple shapes.
+
+<img width="1512" height="982" alt="Screenshot 2026-12-02 at 7 28 44 PM" src="https://github.com/user-attachments/assets/d1d7f25f-bf3e-43ae-82fb-376a3ca10156" />
+
+**Total time spent: 2h**
