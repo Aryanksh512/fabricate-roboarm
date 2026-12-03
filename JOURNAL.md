@@ -19,7 +19,6 @@ I made the upper arm, forearm, and wrist and the base for my robotic arm, scalin
 
 Built the joints and the gripper palm. The hardest part was the base of the fingers, essentially the palm, getting the spacing right. This is obviously just a rigid structure right now, but once I looked at it assembled I realized the base isn't thick enough and the cables will be exposed. Need to redesign before moving to the next assembly version.
 
-
 <img width="1512" height="982" alt="Screenshot 2026-12-03 at 1 30 25 AM" src="https://github.com/user-attachments/assets/bdf1aa4f-4fe8-4536-8ef1-c0967b65f152" />
 
 **Total time spent: 4h**
