@@ -15,7 +15,7 @@ I made the upper arm, forearm, and wrist and the base for my robotic arm, scalin
 
 **Total time spent: 2h**
 
-## Day 3 - Dec 3, 1:30 AM
+## Dec 3, 1:30 AM: Built all the joint segments and second assembly in Fusion 360
 
 Built the joints and the gripper palm. The hardest part was the base of the fingers, essentially the palm, getting the spacing right. This is obviously just a rigid structure right now, but once I looked at it assembled I realized the base isn't thick enough and the cables will be exposed. Need to redesign before moving to the next assembly version.
 
