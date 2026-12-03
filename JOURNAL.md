@@ -1,4 +1,4 @@
-# December 2 6:00pm : Built baseplate assembly in Fusion 360
+# December 2 4:00pm : Built baseplate assembly in Fusion 360
 
 Learned Fusion 360 basics through a tutorial. Built first assembly with a baseplate, bracket, and two fasteners. Got comfortable with sketching, extruding, and the assembly workflow.
 
@@ -11,6 +11,6 @@ Learned Fusion 360 basics through a tutorial. Built first assembly with a basepl
 
 I made the upper arm, forearm, and wrist and the base for my robotic arm, scaling them each and adding holes in the center for the servos. I learned how to make hollow edges using the Shell tool, and most of it was straightforward since the parts are simple shapes.
 
-<img width="1512" height="982" alt="Screenshot 2026-12-02 at 7 28 44 PM" src="https://github.com/user-attachments/assets/d1d7f25f-bf3e-43ae-82fb-376a3ca10156" />
+<img width="1512" height="982" alt="Screenshot 2026-12-02 at 10 20 30 PM" src="https://github.com/user-attachments/assets/fa0728f6-f643-40d5-a5e2-c088f54ad91e" />
 
 **Total time spent: 2h**
