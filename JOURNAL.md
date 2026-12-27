@@ -23,9 +23,12 @@ Built the joints and the gripper palm. The hardest part was the base of the fing
 
 **Total time spent: 4h**
 
-## Dec 4, 8:30 AM: Building the different parts of the arm
+## Dec 4, 4:30 PM: Researching and planning
+I realized that I should research online how people built their models and robot arms similar to what I'm looking for, and then I drew out and scaled an arm similar to what I wanted. 
 
-I built the forarm part of the arm and this took really long because i had to have the bend in the arm go from big to small. Second was designing everything before making was really time taking. But since this is done I can just use the same piece twice now. 
+## Dec 5, 8:30 PM: Building the different parts of the arm
+
+I built the forearm part of the arm, and it took a long time because I had to make the bend go from big to small. Second, designing everything before making was really time-consuming. But since this is done I can just use the same piece twice now. 
 
 <img width="1512" height="940" alt="Screenshot 2026-12-27 at 12 02 51 AM" src="https://github.com/user-attachments/assets/f87402a8-ae21-469c-9b7a-2401e6202d30" />
 
