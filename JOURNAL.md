@@ -11,7 +11,7 @@ I built the forearm part of the arm, and it took a long time because I had to ma
 
 <img width="1512" height="940" alt="Screenshot 2026-12-27 at 12 02 51 AM" src="https://github.com/user-attachments/assets/f87402a8-ae21-469c-9b7a-2401e6202d30" />
 
-**Total time spent: 10h**
+**Total time spent: 7h**
 
 ## Dec 6, 3:30 PM: Servo Housing
 
@@ -19,11 +19,11 @@ I built the servo parts to house everything, and this is where and how the bigge
 
 <img width="1499" height="891" alt="Screenshot 2026-12-27 at 12 06 23 AM" src="https://github.com/user-attachments/assets/833c3ca5-245c-4b5d-9178-6f2e2cf63766" />
 
-**Total time spent: 8h**
+**Total time spent: 3h**
 
 ## Dec 8, 7:30 PM: Base of the Arm
 
-I built the base into 2 parts to house everything but also have easy access for the wires, and then I have add all the weights inside here and I had to take that into account because if the arm is holding too much then it will just tip over and break. So i had to calculate force and max weight which came out to 150 grams. 
+I built the base into 2 parts to house everything but also have easy access for the wires, and then I have add all the weights inside here and I had to take that into account because if the arm is holding too much then it will just tip over and break. So I had to calculate force and max weight, which came out to 150 grams. 
 
 <img width="1512" height="921" alt="Screenshot 2026-12-27 at 12 18 44 AM" src="https://github.com/user-attachments/assets/d2cba339-e3a0-4159-a9db-1be627131bf8" />
 
