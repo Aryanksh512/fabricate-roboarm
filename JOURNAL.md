@@ -1,4 +1,4 @@
-<img width="1509" height="914" alt="Screenshot 2026-12-27 at 12 40 53 AM" src="https://github.com/user-attachments/assets/75ab9b76-78f5-4d74-896c-0d74b4add165" />
+
 # December 2 4:00pm : Built baseplate assembly in Fusion 360
 
 Learned Fusion 360 basics through a tutorial. Built first assembly with a baseplate, bracket, and two fasteners. Got comfortable with sketching, extruding, and the assembly workflow.
@@ -68,13 +68,28 @@ Since this is a surgical robot that is going to simulate how robots do and could
 
 **Total time spent: 7h**
 
+## Dec 16, 10:30 PM: Finished the follower arm's base
+
+I was able to build everything for all the parts that need to control the arm, and they can all be hidden discreetly in the base of the arm; there was some space left for weights so that the arm doesn't tip over.
+
+<img width="1512" height="916" alt="Screenshot 2026-12-27 at 12 43 45 AM" src="https://github.com/user-attachments/assets/0cba7c87-64fd-4856-b4c8-efd96d766992" />
+
+**Total time spent: 6h**
+
+## Dec 17, 7:30 PM: Finished the follower arm's base
+
+I then connected all the parts of the arm I built together with their corresponding axes, and then the hardest part, I think, was seeing how many degrees of freedom I could get. 
+<img width="1504" height="918" alt="Screenshot 2026-12-27 at 12 48 01 AM" src="https://github.com/user-attachments/assets/88020700-78b6-4531-9641-e6f9d4eeb24c" />
+
+**Total time spent: 10h**
+
 ## Dec 20, 10:30 PM: Finished the follower arm
 
-I forgot to document a few parts alongside, but I was able to finish everything and make it look pretty good according to what I wanted. The arm can bend at 3 parts, and then rotate at 2 points. I also built a practice plate because I wanted something to simulate working in a surgical context, picking out tumors and other anomalies.
+I was able to finish everything and make it look pretty good according to what I wanted. The arm can bend at 3 parts, and then rotate at 2 points. I also built a practice plate because I wanted something to simulate working in a surgical context, picking out tumors and other anomalies.
 
-<img width="1511" height="915" alt="Screenshot 2026-12-27 at 12 13 24 AM" src="https://github.com/user-attachments/assets/79904ec3-0c83-400e-b145-f1a93abf5ade" />
+<img width="1509" height="914" alt="Screenshot 2026-12-27 at 12 40 53 AM" src="https://github.com/user-attachments/assets/75ab9b76-78f5-4d74-896c-0d74b4add165" />
 
-**Total time spent: 22h**
+**Total time spent: 6h**
 
 ## Dec 22, 6:30 PM: Built the leader arm's forearms
 
