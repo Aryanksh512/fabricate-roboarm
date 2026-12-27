@@ -1,3 +1,4 @@
+<img width="1509" height="914" alt="Screenshot 2026-12-27 at 12 40 53 AM" src="https://github.com/user-attachments/assets/75ab9b76-78f5-4d74-896c-0d74b4add165" />
 # December 2 4:00pm : Built baseplate assembly in Fusion 360
 
 Learned Fusion 360 basics through a tutorial. Built first assembly with a baseplate, bracket, and two fasteners. Got comfortable with sketching, extruding, and the assembly workflow.
