@@ -1,5 +1,4 @@
 
-**Total time spent: 4h**
 
 ## Dec 4, 4:30 PM: Researching and planning
 I realized that I should research online how people built their models and robot arms similar to what I'm looking for, and then I drew out and scaled an arm similar to what I wanted. 
