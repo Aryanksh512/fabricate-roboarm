@@ -107,12 +107,13 @@ I realized that I have to make the base first before I move on with the arm beca
 
 **Total time spent: 8h**
 
-## Dec 24, 10:30 PM: Completed leader arm
+## Dec 26, 10:30 PM: Completed leader arm
 
 I was able to reach a satisfactory point with the leader arm that has the same move as the follower arm and has the trigger. The base and then the wrist can both rotate, and then the follower arm will replicate the movement. 
 
 <img width="1512" height="900" alt="Screenshot 2026-12-27 at 12 31 22 AM" src="https://github.com/user-attachments/assets/6ea055c7-3416-4fca-801d-70fddc418b2f" />
 
+**Total time spent: 15h**
 
 
 
