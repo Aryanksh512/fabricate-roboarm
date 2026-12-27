@@ -3,6 +3,8 @@
 ## Dec 4, 4:30 PM: Researching and planning
 I realized that I should research online how people built their models and robot arms similar to what I'm looking for, and then I drew out and scaled an arm similar to what I wanted. 
 
+**Total time spent: 5h**
+
 ## Dec 5, 8:30 PM: Building the different parts of the arm
 
 I built the forearm part of the arm, and it took a long time because I had to make the bend go from big to small. Second, designing everything before making was really time-consuming. But since this is done I can just use the same piece twice now. 
